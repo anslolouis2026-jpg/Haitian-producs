@@ -3,88 +3,94 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>HAITIAN STORE</title>
 
 <style>
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
 body {
     font-family: Arial, sans-serif;
     background: #f5f6fa;
-    color: #222;
+    color: #172238;
 }
 
 header {
     background: #101d35;
     color: white;
+    padding: 25px 15px;
     text-align: center;
-    padding: 25px 10px;
 }
 
 header h1 {
-    font-size: 30px;
-    letter-spacing: 2px;
+    font-size: 29px;
+    letter-spacing: 3px;
 }
 
 header p {
     margin-top: 8px;
-    color: #ddd;
+    color: #d5b56a;
 }
 
 nav {
     background: white;
-    padding: 15px;
     display: flex;
     justify-content: center;
-    gap: 12px;
+    gap: 10px;
+    padding: 15px 5px;
     flex-wrap: wrap;
     position: sticky;
     top: 0;
     z-index: 10;
-    box-shadow: 0 2px 8px #ddd;
+    box-shadow: 0 3px 10px #ddd;
 }
 
 nav button {
     border: none;
-    padding: 11px 22px;
     background: #101d35;
     color: white;
-    border-radius: 20px;
-    cursor: pointer;
+    padding: 11px 17px;
+    border-radius: 6px;
     font-weight: bold;
+    cursor: pointer;
 }
 
 nav button:hover {
-    background: #d69e36;
+    background: #c59a42;
 }
 
 .hero {
-    background: linear-gradient(120deg,#101d35,#263e62);
+    background: linear-gradient(135deg,#101d35,#263f68);
     color: white;
+    padding: 65px 15px;
     text-align: center;
-    padding: 45px 15px;
 }
 
 .hero h2 {
-    font-size: 27px;
-    margin-bottom: 12px;
+    font-size: 29px;
+    margin-bottom: 15px;
 }
 
 .hero p {
-    color: #eee;
+    color: #ddd;
+    line-height: 1.6;
+}
+
+.gold {
+    color: #e4bd69;
 }
 
 .container {
-    padding: 25px 12px;
     max-width: 1100px;
     margin: auto;
+    padding: 25px 12px;
 }
 
-.section-title {
+.title {
     text-align: center;
     margin: 20px 0;
     font-size: 25px;
@@ -92,158 +98,164 @@ nav button:hover {
 
 .products {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 13px;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 14px;
 }
 
-.card {
+.product {
     background: white;
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 3px 10px #ddd;
     text-align: center;
+    box-shadow: 0 3px 12px #ddd;
     padding-bottom: 15px;
 }
 
-.card img {
+.product img {
     width: 100%;
     height: 155px;
     object-fit: cover;
     background: #eee;
 }
 
-.card h3 {
+.product h3 {
     font-size: 15px;
-    margin: 12px 5px 8px;
+    margin: 12px 4px;
 }
 
 .price {
-    color: #16783d;
-    font-size: 17px;
+    color: #16834b;
+    font-size: 18px;
     font-weight: bold;
-    margin: 8px;
+    margin-bottom: 12px;
 }
 
-.card button {
+.product button {
+    border: none;
     background: #101d35;
     color: white;
-    border: none;
     padding: 10px 12px;
-    border-radius: 7px;
+    border-radius: 6px;
     cursor: pointer;
-    margin-top: 5px;
 }
 
-.card button:hover {
-    background: #d69e36;
+.product button:hover {
+    background: #c59a42;
 }
 
 .cart {
     background: white;
     padding: 20px;
     border-radius: 12px;
-    margin-top: 35px;
-    box-shadow: 0 3px 10px #ddd;
+    margin-top: 40px;
+    box-shadow: 0 3px 12px #ddd;
 }
 
 .cart h2 {
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .cart-item {
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
     gap: 10px;
-    padding: 10px 0;
-    border-bottom: 1px solid #ddd;
-    font-size: 14px;
 }
 
 .remove {
-    background: #c62828;
+    background: #d83232;
     color: white;
     border: none;
-    padding: 5px 9px;
+    padding: 7px;
     border-radius: 5px;
 }
 
 .total {
-    font-size: 20px;
+    margin-top: 20px;
     font-weight: bold;
-    margin: 18px 0;
+    line-height: 1.8;
 }
 
 .whatsapp {
     display: block;
-    background: #20b95a;
+    background: #20bd60;
     color: white;
+    padding: 15px;
     text-align: center;
-    padding: 14px;
-    border-radius: 8px;
     text-decoration: none;
+    border-radius: 8px;
     font-weight: bold;
-    margin-top: 12px;
+    margin-top: 20px;
 }
 
 .contact {
     margin-top: 35px;
-    padding: 30px 15px;
     background: #101d35;
     color: white;
+    padding: 35px 15px;
     text-align: center;
-    border-radius: 10px;
+    border-radius: 12px;
+    line-height: 2;
 }
 
 .contact a {
-    color: #62e78b;
+    color: #e4bd69;
     text-decoration: none;
-    font-weight: bold;
 }
 
 .chat {
     background: white;
-    margin-top: 25px;
-    padding: 18px;
+    margin-top: 30px;
+    padding: 20px;
     border-radius: 12px;
-    box-shadow: 0 3px 10px #ddd;
+    box-shadow: 0 3px 12px #ddd;
 }
 
 .chat h2 {
-    margin-bottom: 12px;
+    margin-bottom: 15px;
 }
 
-.chat-message {
-    background: #e8f0ff;
-    padding: 13px;
+.message {
+    background: #eaf0fb;
+    padding: 15px;
     border-radius: 10px;
     margin-bottom: 12px;
-    font-size: 14px;
+    line-height: 1.6;
+}
+
+.chat input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    margin-bottom: 10px;
 }
 
 .chat button {
     background: #101d35;
     color: white;
-    padding: 11px;
+    padding: 12px;
     border: none;
     border-radius: 7px;
-    cursor: pointer;
     width: 100%;
 }
 
 footer {
-    text-align: center;
-    padding: 22px;
     background: #101d35;
     color: white;
-    margin-top: 30px;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
 }
 
-@media(min-width: 650px) {
+@media(min-width:700px) {
     .products {
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(4,1fr);
     }
 
-    .card img {
+    .product img {
         height: 190px;
     }
 }
@@ -254,277 +266,335 @@ footer {
 
 <header>
     <h1>HAITIAN STORE</h1>
-    <p>Votre boutique, votre satisfaction !</p>
+    <p>QUALITY • STYLE • ELEGANCE</p>
 </header>
 
 <nav>
-    <button onclick="filterProducts('all')">Accueil</button>
-    <button onclick="filterProducts('men')">MEN</button>
-    <button onclick="filterProducts('women')">WOMEN</button>
-    <button onclick="filterProducts('other')">AUTRES</button>
-    <button onclick="showCart()">🛒 PANIER (<span id="cartCount">0</span>)</button>
+    <button onclick="showProducts('all')">ACCUEIL</button>
+    <button onclick="showProducts('men')">MEN</button>
+    <button onclick="showProducts('women')">WOMEN</button>
+    <button onclick="showProducts('other')">AUTRES</button>
+    <button onclick="goCart()">🛒 PANIER (<span id="count">0</span>)</button>
 </nav>
 
 <section class="hero">
-    <h2>Bienvenue chez HAITIAN STORE</h2>
-    <p>Découvrez nos produits et passez votre commande facilement.</p>
+    <h2>Bienvenue chez <span class="gold">HAITIAN STORE</span></h2>
+    <p>Découvrez nos produits et profitez d'une expérience shopping exceptionnelle.</p>
 </section>
 
 <main class="container">
 
-    <h2 class="section-title" id="categoryTitle">Nos produits</h2>
+    <h2 class="title" id="productTitle">NOS PRODUITS</h2>
 
     <div class="products" id="products"></div>
 
     <section class="cart" id="cart">
-        <h2>🛒 Mon panier</h2>
+
+        <h2>🛒 MON PANIER</h2>
 
         <div id="cartItems">
             Votre panier est vide.
         </div>
 
-        <div class="total" id="total">Total : 0</div>
+        <div class="total" id="total"></div>
 
-        <a class="whatsapp" id="orderButton"
+        <a class="whatsapp"
+           id="order"
            href="https://wa.me/50932429034"
            target="_blank">
-           Commander sur WhatsApp
+           COMMANDER SUR WHATSAPP
         </a>
+
     </section>
 
     <section class="chat">
-        <h2>💬 Boîte de discussion</h2>
 
-        <div class="chat-message" id="chatMessage">
-            Bonjour ! Bienvenue chez HAITIAN STORE.
-            <br><br>
+        <h2>💬 Discussion</h2>
+
+        <div class="message" id="messages">
+            Bonjour et bienvenue chez HAITIAN STORE !<br><br>
             Si vous voulez commander un produit,
             cliquez sur Ajouter au panier.
         </div>
 
-        <button onclick="chatReply()">
-            Voir les informations de commande
+        <input id="question"
+               type="text"
+               placeholder="Écrivez votre message...">
+
+        <button onclick="sendMessage()">
+            Envoyer
         </button>
+
     </section>
 
     <section class="contact">
-        <h2>Contactez-nous</h2>
-        <p>Pour vos commandes et informations :</p>
-        <br>
+
+        <h2>CONTACTEZ-NOUS</h2>
+
+        <p>Nous sommes disponibles pour vos commandes.</p>
+
         <p>WhatsApp : +509 32429034</p>
-        <br>
+
         <a href="https://wa.me/50932429034" target="_blank">
-            Discuter avec nous sur WhatsApp
+            DISCUTER AVEC NOUS
         </a>
+
     </section>
 
 </main>
 
 <footer>
-    <p>© 2026 HAITIAN STORE - Tous droits réservés.</p>
+    © 2026 HAITIAN STORE
+    <br>
+    Tous droits réservés.
 </footer>
 
 <script>
 
-const productsList = [
+// PRODUITS DE LA BOUTIQUE
+
+const productsData = [
 
 {
-    id: 1,
-    name: "Parfum",
-    price: 1200,
-    currency: "G",
-    category: "women",
-    image: "https://images.unsplash.com/photo-1541643600914-78b084683601?w=500"
+id:1,
+name:"Parfum",
+price:1200,
+currency:"G",
+category:"women",
+image:"https://images.unsplash.com/photo-1541643600914-78b084683601?w=500"
 },
 
 {
-    id: 2,
-    name: "Aventus Bleu for Him",
-    price: 1000,
-    currency: "G",
-    category: "men",
-    image: "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500"
+id:2,
+name:"Aventus Bleu for Him",
+price:1000,
+currency:"G",
+category:"men",
+image:"https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500"
 },
 
 {
-    id: 3,
-    name: "Spray",
-    price: 500,
-    currency: "G",
-    category: "men",
-    image: "https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=500"
+id:3,
+name:"Spray",
+price:500,
+currency:"G",
+category:"men",
+image:"https://images.unsplash.com/photo-1595425970377-c9703cf48b6d?w=500"
 },
 
 {
-    id: 4,
-    name: "Livre",
-    price: 334,
-    currency: "$",
-    category: "other",
-    image: "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500"
+id:4,
+name:"Livre",
+price:334,
+currency:"$",
+category:"other",
+image:"https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500"
 }
 
 ];
 
 let cart = [];
 
-function displayProducts(category = "all") {
+// AFFICHAGE DES PRODUITS
 
-    const area = document.getElementById("products");
-    area.innerHTML = "";
+function showProducts(category) {
 
-    const filtered = productsList.filter(product =>
-        category === "all" || product.category === category
-    );
+const area = document.getElementById("products");
 
-    filtered.forEach(product => {
+area.innerHTML = "";
 
-        area.innerHTML += `
-        <div class="card">
+const filtered = productsData.filter(p =>
+category === "all" || p.category === category
+);
 
-            <img src="${product.image}"
-                 alt="${product.name}"
-                 onerror="this.src='https://placehold.co/400x400?text=Produit'">
+filtered.forEach(p => {
 
-            <h3>${product.name}</h3>
+area.innerHTML += `
 
-            <div class="price">
-                ${product.price} ${product.currency}
-            </div>
+<div class="product">
 
-            <button onclick="addToCart(${product.id})">
-                Ajouter au panier
-            </button>
+<img src="${p.image}"
+alt="${p.name}"
+onerror="this.src='https://placehold.co/400x400?text=Produit'">
 
-        </div>
-        `;
+<h3>${p.name}</h3>
 
-    });
+<div class="price">
+${p.price} ${p.currency}
+</div>
 
-    if (filtered.length === 0) {
-        area.innerHTML = "<p>Aucun produit disponible.</p>";
-    }
+<button onclick="addProduct(${p.id})">
+Ajouter au panier
+</button>
+
+</div>
+
+`;
+
+});
+
+const titles = {
+all:"NOS PRODUITS",
+men:"COLLECTION MEN",
+women:"COLLECTION WOMEN",
+other:"AUTRES PRODUITS"
+};
+
+document.getElementById("productTitle").textContent =
+titles[category];
+
 }
 
-function filterProducts(category) {
+// AJOUTER AU PANIER
 
-    displayProducts(category);
+function addProduct(id) {
 
-    const titles = {
-        all: "Tous nos produits",
-        men: "Produits MEN",
-        women: "Produits WOMEN",
-        other: "Autres produits"
-    };
+const product = productsData.find(p => p.id === id);
 
-    document.getElementById("categoryTitle").textContent =
-        titles[category];
+const existing = cart.find(p => p.id === id);
+
+if(existing) {
+existing.quantity++;
+} else {
+cart.push({...product,quantity:1});
 }
 
-function addToCart(id) {
+updateCart();
 
-    const product = productsList.find(p => p.id === id);
+alert("Produit ajouté au panier !");
 
-    const existing = cart.find(p => p.id === id);
-
-    if (existing) {
-        existing.quantity++;
-    } else {
-        cart.push({...product, quantity: 1});
-    }
-
-    updateCart();
-
-    alert(product.name + " ajouté au panier !");
 }
 
-function removeFromCart(id) {
+// SUPPRIMER UN PRODUIT
 
-    cart = cart.filter(p => p.id !== id);
+function removeProduct(id) {
 
-    updateCart();
+cart = cart.filter(p => p.id !== id);
+
+updateCart();
+
 }
+
+// ACTUALISER LE PANIER
 
 function updateCart() {
 
-    const items = document.getElementById("cartItems");
+const area = document.getElementById("cartItems");
 
-    const count = document.getElementById("cartCount");
+area.innerHTML = "";
 
-    const totalElement = document.getElementById("total");
+let count = 0;
 
-    items.innerHTML = "";
+let totals = {
+G:0,
+$:0
+};
 
-    let countTotal = 0;
-    let total = 0;
+if(cart.length === 0) {
 
-    if (cart.length === 0) {
-        items.innerHTML = "Votre panier est vide.";
-    }
-
-    cart.forEach(product => {
-
-        countTotal += product.quantity;
-        total += product.price * product.quantity;
-
-        items.innerHTML += `
-        <div class="cart-item">
-            <span>
-                ${product.name} x ${product.quantity}
-                <br>
-                ${product.price * product.quantity} ${product.currency}
-            </span>
-
-            <button class="remove"
-                onclick="removeFromCart(${product.id})">
-                Retirer
-            </button>
-        </div>
-        `;
-
-    });
-
-    count.textContent = countTotal;
-
-    totalElement.textContent = "Total : " +
-        total + " (selon les devises des produits)";
-
-    let message = "Bonjour HAITIAN STORE ! Je voudrais commander :\n";
-
-    cart.forEach(product => {
-        message += "\n- " + product.name +
-        " x " + product.quantity +
-        " : " + (product.price * product.quantity) +
-        " " + product.currency;
-    });
-
-    message += "\n\nMerci de me contacter pour confirmer ma commande.";
-
-    document.getElementById("orderButton").href =
-        "https://wa.me/50932429034?text=" +
-        encodeURIComponent(message);
-}
-
-function showCart() {
-
-    document.getElementById("cart").scrollIntoView({
-        behavior: "smooth"
-    });
+area.innerHTML = "Votre panier est vide.";
 
 }
 
-function chatReply() {
+cart.forEach(p => {
 
-    document.getElementById("chatMessage").innerHTML =
-        "Pour commander un produit :<br><br>" +
-        "1. Choisissez votre produit.<br>" +
-        "2. Cliquez sur Ajouter au panier.<br>" +
-        "3. Ouvrez votre panier.<br>" +
-        "4. Cliquez sur Commander sur WhatsApp.";
+count += p.quantity;
+
+totals[p.currency] += p.price * p.quantity;
+
+area.innerHTML += `
+
+<div class="cart-item">
+
+<span>
+${p.name} x ${p.quantity}
+<br>
+${p.price * p.quantity} ${p.currency}
+</span>
+
+<button class="remove"
+onclick="removeProduct(${p.id})">
+Retirer
+</button>
+
+</div>
+
+`;
+
+});
+
+document.getElementById("count").textContent = count;
+
+document.getElementById("total").innerHTML =
+"Total : " + totals.G + " G<br>" +
+"Total : " + totals.$ + " $";
+
+let message = "Bonjour HAITIAN STORE ! Ma commande :\n";
+
+cart.forEach(p => {
+
+message += "\n" + p.name +
+" x " + p.quantity +
+" = " + (p.price * p.quantity) +
+" " + p.currency;
+
+});
+
+message += "\n\nMerci de confirmer ma commande.";
+
+document.getElementById("order").href =
+"https://wa.me/50932429034?text=" +
+encodeURIComponent(message);
 
 }
 
-displayProducts();
+// ALLER AU PANIER
+
+function goCart() {
+
+document.getElementById("cart").scrollIntoView({
+behavior:"smooth"
+});
+
+}
+
+// DISCUSSION
+
+function sendMessage() {
+
+const input = document.getElementById("question");
+
+const messages = document.getElementById("messages");
+
+const text = input.value.trim();
+
+if(text === "") return;
+
+messages.innerHTML +=
+"<br><br><b>Vous :</b> " + escapeHTML(text);
+
+messages.innerHTML +=
+"<br><br><b>HAITIAN STORE :</b> Pour commander un produit, cliquez sur Ajouter au panier, puis sur Commander sur WhatsApp.";
+
+input.value = "";
+
+}
+
+function escapeHTML(text) {
+return text.replace(/[&<>"']/g, function(c) {
+return {
+'&':'&amp;',
+'<':'&lt;',
+'>':'&gt;',
+'"':'&quot;',
+"'":'&#39;'
+}[c];
+});
+}
+
+// DÉMARRAGE
+
+showProducts("all");
 
 updateCart();
 
